@@ -81,6 +81,11 @@ const discographySwiper = new Swiper(".txt_discography", {
         prevEl: ".txt_discography .swiper-button-prev",
     },
 
+    autoplay: {
+        delay: 1800,
+        disableOnInteraction: false,
+    },
+
     on: {
         init: function () {
             changeBackground(this);
